@@ -1,0 +1,1 @@
+import{j as a}from"./index-NRcW3n0W.js";import{E as o,T as e}from"./EmailChangeTokenPage-pjHGh4q1.js";import{b as n}from"./emailChangeService-bLM_PyqM.js";import"./vendor-DFXNMGXD.js";import"./useNoThirdPartyDocument-DsbZ51rS.js";import"./hardNavigate-Ct-enaQW.js";const c=()=>a.jsx(o,{action:e.Cancel,run:n});export{c as default};
