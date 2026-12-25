@@ -1,1 +1,0 @@
-import{j as o,H as e}from"./index-D7iBKQqz.js";import{i as n}from"./directory-CHUe3ty0.js";function i({approvedCount:t}){return n(t)?null:o.jsx(e,{children:o.jsx("meta",{name:"robots",content:"noindex, nofollow"})})}export{i as D};
