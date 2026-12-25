@@ -1,1 +1,0 @@
-import{j as o}from"./index-DUPTd_Qu.js";import{E as a,T as r}from"./EmailChangeTokenPage-DtLDVTxv.js";import{a as p}from"./emailChangeService-D-ah-svd.js";import"./vendor-3Ql6F4_6.js";import"./useNoThirdPartyDocument-CqSyN9c_.js";import"./hardNavigate-Ct-enaQW.js";const g=()=>o.jsx(a,{action:r.Approve,run:p});export{g as default};
