@@ -1,0 +1,1 @@
+const i=new RegExp("\\p{L}","u"),e=new RegExp("\\p{Nd}","u"),n=/[\p{Script=Arabic}\p{Script=Hebrew}\p{Script=Syriac}\p{Script=Thaana}\p{Script=Nko}\p{Script=Adlam}]/u;function o(t,p){var c;const r=(c=i.exec(t))==null?void 0:c[0];return r?n.test(r)?"rtl":"ltr":e.test(t)?"ltr":p}export{o as t};

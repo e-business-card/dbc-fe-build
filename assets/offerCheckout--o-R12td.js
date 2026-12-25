@@ -1,0 +1,1 @@
+const r="The offer is being set up. Please try again in a minute or write to support.",s=t=>{var e;const a=t.response;return(a==null?void 0:a.status)===503&&((e=a.data)==null?void 0:e.error)==="offer_unavailable"};export{r as O,s as i};
