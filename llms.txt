@@ -4,8 +4,8 @@
 
 ## Pricing
 
-- Free: $0. 2 cards, lifetime access, no credit card.
-- Pro Lifetime: $45 one-time. Up to 3 cards, lead capture, analytics, CSV export, and downloads made from a card: a print kit, an email signature and a video-call background. Lifetime means for as long as Digital QR Card operates.
+- Free: $0. 2 cards, lifetime access, no credit card, and a basic email signature and a basic video-call background, each with a small Digital QR Card mark.
+- Pro Lifetime: $45 one-time. Up to 3 cards, lead capture, analytics, CSV export, and downloads made from a card: a print kit, and the full email signature and video-call background (every layout and design, the photo, the picture with your QR code, and no Digital QR Card mark). Lifetime means for as long as Digital QR Card operates.
 - Starter Crew: $99 one-time, 3 seats.
 - Family Pack: $149 one-time, 5 seats.
 - Crew Ten: $249 one-time, 10 seats.
