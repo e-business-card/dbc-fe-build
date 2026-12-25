@@ -1,0 +1,1 @@
+import{j as t}from"./index-DIKZzrMZ.js";import{S as r}from"./SidebarLayout-BLzPhhTq.js";import{O as o}from"./vendor-3Ql6F4_6.js";import"./CardAvatar-Gp5-JbWL.js";import"./inertPage-DL8YvhZv.js";import"./directoryHub-DlKKSPyt.js";import"./proxy-BNIfGz8O.js";const f=()=>t.jsx(r,{fluid:!0,noSection:!0,children:t.jsx(o,{})});export{f as default};

@@ -1,1 +1,0 @@
-import{j as o,H as e}from"./index-BB05Poco.js";import{i as n}from"./directory-DG_jpbcp.js";function i({approvedCount:t}){return n(t)?null:o.jsx(e,{children:o.jsx("meta",{name:"robots",content:"noindex, nofollow"})})}export{i as D};
