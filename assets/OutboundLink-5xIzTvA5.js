@@ -1,0 +1,1 @@
+import{e as n,j as r,a1 as i}from"./index-DnQF_PZm.js";const l=({id:s,href:a,className:e,children:o})=>{const{t}=n();return r.jsxs("a",{href:a,className:e,target:"_blank",rel:"noopener",...i(s),children:[o,r.jsx("i",{className:"bi bi-box-arrow-up-right mft-out","aria-hidden":"true"}),r.jsx("span",{className:"mft-sr",children:t("moreFromTeam.newTab")})]})};export{l as O};
